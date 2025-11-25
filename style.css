@@ -1,0 +1,212 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.sticky{
+    display: flex;
+    list-style-type: none;
+    justify-content: space-around;
+    align-items: center;
+    color: red;
+    font-size: 150%;
+    /* font-weight: bold; */
+}
+.sticky li a{
+   
+    text-decoration: none;
+    color: red;
+    font-size: 100%;
+}
+.section{
+    background-color: white;
+    position: sticky;
+	top: 0px;
+    padding: 10px;
+    z-index:1;
+}
+.sticky li:hover{
+    transition: 0.9s;
+    cursor: pointer;
+    border-bottom: 2px solid red;
+}
+.logo{
+   margin-left: 300px;
+}
+
+ .section-1{
+    display: grid;
+    grid-template-areas: ' bc bc-1 bc-2'
+    'sandeep sandeep sandeep';
+ }
+ #bc{
+    grid-area: bc;
+ }
+ #bc-1{
+    grid-area: bc-1;
+ }
+ #bc-2{
+    grid-area: bc-2;
+ }
+ 
+.bannercoffee img{
+    width: 100%; 
+    height: 410px;
+}  
+
+.bannercoffee{
+    position: relative;
+    
+}
+.bannercoffee span{
+    background-color: rgba(209, 10, 10, 0.826);
+    font : 16px gotham-bold;
+    color: white;
+    padding: 8px 25px;
+    border-radius: 20px;
+    position: absolute;
+    top:85%;
+    left: 30%;
+}
+.bannercoffee span:hover{
+    cursor: pointer;
+    text-decoration: underline;
+    color: white;
+   
+}
+.sandeep
+{
+    background-image: url("./picture/pexels-verschoren-maurits-3756728.jpg");
+    height: 500px;
+    background-size: 100%;
+    position: relative;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    grid-area: sandeep;
+
+}
+.sandeep span:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+.vasanth{
+    position: absolute;
+    top: 10%;
+    left: 25%;
+  
+}   
+#back{
+    position: relative;
+
+}
+.new-3{
+    background-color: rgba(209, 10, 10, 0.826);
+    font : 16px gotham-bold;
+    color: white;
+    padding: 8px 25px;
+    border-radius: 20px;
+    position: absolute;
+    bottom: 10%;
+    left: 40%;
+}
+.new-3 .icons:hover{
+    cursor: pointer;
+    color: white;
+   
+
+}
+.icons{
+    display: flex;
+    background-color: white;
+    justify-content: space-around;
+    list-style-type: none;
+    left: 50%;
+    font-size: 150%;
+    padding: 25px;
+   
+}
+h3{
+    padding: 10px;
+}
+.footerone  {
+    margin: 50px ;
+}
+.footerTwo {
+    margin-top: 20px
+}
+.footerThree{
+    margin: 50px ;
+}
+.footerFour{
+    margin: 10px ;
+}
+.foot{
+    display: flex;
+    justify-content: space-around;
+    /* align-items: baseline; */
+    margin-top: 10px;
+    padding: 10px;
+    opacity: .8;
+    border: 1px solid #c9c9c9;
+    border-left:none ;
+    border-right: none;
+}
+.foot ul li{
+    list-style-type: none;
+}
+.foot a{
+    text-decoration: none;
+    color: black;
+}
+p{
+    margin-left: 25px;
+    padding: 10px;
+}
+@media only screen and (min-width: 600px) {
+    /* .section-1{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+     }
+     .vasanth{
+        height:200px;
+     }
+     .banner{
+        width: 100%;
+     } */
+
+    
+    }
+    /* @media only screen and (min-width: 700px){
+        .section-1{
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+         }
+         .vasanth{
+            height:200px;
+         }
+         .banner{
+            width: 100%;
+         }
+
+    } */
+    
+     /* .section{
+        display: flex;
+        flex-direction: column;
+
+     } */
+     @media screen and (max-width: 700px) {
+        .section-1{
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+         }
+         .vasanth{
+            height:200px;
+         }
+         .banner{
+            width: 100%;
+         }
+        }
+      
